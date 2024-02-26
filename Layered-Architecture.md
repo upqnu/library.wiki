@@ -40,3 +40,8 @@ Repository에서는 입력된 과일의 이름, 입고날짜, 가격을 SQL을 �
   
 ![image](https://github.com/upqnu/library/assets/101033614/3535e832-528d-4c87-ac95-3b0bc1338eb5)
   
+---  
+  
+아직 FruitRepository를 나누는 것은 코드를 작성하지 못했다. 강의를 그대로 따라하는 수준으로 하면 될 것 같은데,  
+이해가 덜 된 상태라서 ... 이해 후에 코드를 작성하려고 한다.  
+  
