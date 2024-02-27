@@ -7,4 +7,5 @@
 <li><a href="Three APIs using SQL">Three APIs using SQL</a></li>
 <li><a href="dice rolling">dice rolling</a></li>
 <li><a href="Layered Architecture">Layered Architecture</a></li>
+<li><a href="JPA">JPA</a></li>
 </ul>
