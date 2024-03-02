@@ -89,7 +89,7 @@ System.out.println(sum); // 결과: 30
   
 Stream API의 다양한 기능들은 대부분 람다를 필요로 하기 때문에 람다를 이해하고 사용할 수 있어야 한다.
 
-### 메서드 레퍼런스 method reference
+### <메서드 레퍼런스 method reference>
   
 위 코드에서 주석처리된 (2)번에서 `Integer::intValue`가 바로 메서드 레퍼런스의 예이다. 메서드 레퍼런스를 사용하는 이유는  
 - 메서드 시그니처 유지하면서도
